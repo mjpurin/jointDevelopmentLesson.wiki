@@ -1,0 +1,2 @@
+ローカルパス　~/sites/github/jointDevelopmentLesson
+
